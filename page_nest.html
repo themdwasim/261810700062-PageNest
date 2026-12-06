@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PageNest | Sample Bookstore Page</title>
+
+  <!-- Font Awesome icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- 1) External CSS -->
+  <link rel="stylesheet" href="page_nest.css">
+
+  <!-- 2) Internal CSS -->
+  <style>
+    footer {
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <header id="site-header">
+    <h1>PageNest</h1>
+    <p>Your imaginary corner for good books.</p>
+  </header>
+
+  <section id="about">
+    <h2>About the Store</h2>
+    <p>
+      <strong>Free delivery on your 1<sup>st</sup> order</strong>.
+      A good book is <em>always</em> a good friend.
+      <i>Pustak hi sachcha mitra hai</i>.
+      <em>This is a practice page and <strong>does not sell real books</strong>.</em>
+    </p>
+  </section>
+
+  <section id="books">
+    <h2>Featured Books</h2>
+
+    <div class="book-card">
+      <h3><i class="fa-solid fa-book"></i> The Little Coder</h3>
+      <p>A friendly first step into programming. Price: <b class="price">₹ 199</b></p>
+    </div>
+
+    <div class="book-card">
+      <h3><i class="fa-solid fa-book"></i> Chemistry Made Easy</h3>
+      <p>Simple notes on acids like H<sub>2</sub>SO<sub>4</sub>. Price: <b class="price">₹ 249</b></p>
+    </div>
+
+    <div class="book-card">
+      <!-- 3) Inline CSS -->
+      <h3 style="color: darkgreen;"><i class="fa-solid fa-book"></i> Maths Magic</h3>
+      <p>Fun tricks with x<sup>3</sup> + y<sup>3</sup>. Price: <b class="price">₹ 179</b></p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <ul class="contact-list">
+      <li><i class="fa-solid fa-envelope"></i> books@example.com</li>
+      <li><i class="fa-solid fa-phone"></i> 00000 00000</li>
+      <li><i class="fa-solid fa-store"></i> Shop No. 0</li>
+    </ul>
+  </section>
+
+  <div class="button-row">
+    <button type="button"><i class="fa-solid fa-book-open"></i> Browse Books</button>
+    <button type="button"><i class="fa-solid fa-tags"></i> View Offers</button>
+  </div>
+
+  <footer>
+    <p>&copy; PageNest — practice page by Vasim Alam , Regsitration No - 261810700062 </p>
+  </footer>
+
+</body>
+</html>
+<!--
+  Task 7: The inline style on the Maths Magic h3 wins because inline styles have higher specificity than any selector in style.css, so the external h3 colour is crossed out.
+  Task 8: The padding change disappeared after refresh because Inspector edits only change the page in the browser's memory, not the index.html or style.css files on disk.
+-->
+
+
